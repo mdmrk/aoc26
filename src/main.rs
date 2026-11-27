@@ -26,7 +26,7 @@ impl Args {
                 args.day = arg
                     .parse()
                     .map_err(|_| "Must provide a valid positive number")?;
-                if args.day < 1 || args.day > 1 {
+                if args.day < 1 || args.day > get_days().len() {
                     return Err("Day must be between 1 and 1".into());
                 }
             }
