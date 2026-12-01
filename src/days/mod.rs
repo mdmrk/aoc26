@@ -7,6 +7,6 @@ pub fn get_days() -> Vec<Box<dyn Day>> {
 pub trait Day {
     fn problem(&self) -> &'static str;
     fn input(&self) -> &'static str;
-    fn part1(&self, input: &String) -> String;
-    fn part2(&self, input: &String) -> String;
+    fn part1(&self, input: &String) -> usize;
+    fn part2(&self, input: &String) -> usize;
 }
