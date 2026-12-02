@@ -1,7 +1,8 @@
 mod d01;
+mod d02;
 
 pub fn get_days() -> Vec<Box<dyn Day>> {
-    vec![Box::new(d01::D01)]
+    vec![Box::new(d01::D01), Box::new(d02::D02)]
 }
 
 pub trait Day {
