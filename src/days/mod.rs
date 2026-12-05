@@ -2,6 +2,7 @@ mod d01;
 mod d02;
 mod d03;
 mod d04;
+mod d05;
 
 pub fn get_days() -> Vec<Box<dyn Day>> {
     vec![
@@ -9,6 +10,7 @@ pub fn get_days() -> Vec<Box<dyn Day>> {
         Box::new(d02::D02),
         Box::new(d03::D03),
         Box::new(d04::D04),
+        Box::new(d05::D05),
     ]
 }
 
